@@ -1,6 +1,6 @@
 cask "evolutivex-voice-interconnector" do
   version "1.0.0"
-  sha256 "68f825d9eabba7fbbe437f98a5a1592506ea87270cf333b1a546b8bb8e608603"
+  sha256 "eda84779c07a3dcbf3457318efa479ad71dda452a00879f03078d1d68ab72c48"
 
   url "https://github.com/EvolutiveX/Voice-InterConnector/releases/download/v#{version}/evolutivex-voice-interconnector-#{version}-arm64-macos.tar.gz"
   name "EvolutiveX Voice-InterConnector"
